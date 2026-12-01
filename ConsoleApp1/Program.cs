@@ -1,1 +1,60 @@
-﻿Console.WriteLine("Hello, World!");
+﻿// övning 1
+// if (1 >3)
+//{
+//    Console.WriteLine("Det kan vara så ");
+//}
+//else
+//{
+    //Console.WriteLine("jag är kungen ");
+
+//}
+// Övnings 2
+//Console.WriteLine(" Vad heter du?");
+//string name = Console.ReadLine();
+//if (name == "Rami")
+//{
+  //  Console.WriteLine ("välkommen ");
+//}
+//else
+//{
+  //  Console.WriteLine("hör inte här "); 
+//}
+//Console.ReadLine();
+
+// övning 3
+
+//Console.WriteLine("username");
+//string user = Console.ReadLine();
+//Console.WriteLine("password");
+//string pass = Console.ReadLine();
+
+//if ( user == "rami" && pass =="22214")
+//{
+  //  Console.WriteLine("correct");
+//}
+//else
+//{
+  //  Console.WriteLine("Wrong username or password");
+
+//}
+//Console.ReadLine();
+
+// övning 4
+
+//for (int i = 0; i<32; i++)
+//{
+  //  Console.WriteLine("Hello, world!!");
+//}
+//Console.ReadLine();
+
+//övning 5 
+// Console.WriteLine("password");
+// string pass = "";
+// while (pass != "23143")
+// {
+//     pass = Console.ReadLine();
+// }
+// Console.WriteLine("wellcome");
+// Console.ReadLine();
+
+//övning 6
