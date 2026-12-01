@@ -5,7 +5,7 @@
 //}
 //else
 //{
-    //Console.WriteLine("jag är kungen ");
+//Console.WriteLine("jag är kungen ");
 
 //}
 // Övnings 2
@@ -13,11 +13,11 @@
 //string name = Console.ReadLine();
 //if (name == "Rami")
 //{
-  //  Console.WriteLine ("välkommen ");
+//  Console.WriteLine ("välkommen ");
 //}
 //else
 //{
-  //  Console.WriteLine("hör inte här "); 
+//  Console.WriteLine("hör inte här "); 
 //}
 //Console.ReadLine();
 
@@ -30,11 +30,11 @@
 
 //if ( user == "rami" && pass =="22214")
 //{
-  //  Console.WriteLine("correct");
+//  Console.WriteLine("correct");
 //}
 //else
 //{
-  //  Console.WriteLine("Wrong username or password");
+//  Console.WriteLine("Wrong username or password");
 
 //}
 //Console.ReadLine();
@@ -43,7 +43,7 @@
 
 //for (int i = 0; i<32; i++)
 //{
-  //  Console.WriteLine("Hello, world!!");
+//  Console.WriteLine("Hello, world!!");
 //}
 //Console.ReadLine();
 
@@ -58,3 +58,28 @@
 // Console.ReadLine();
 
 //övning 6
+
+// Console.WriteLine("skriv det numret som du tänkte? ");
+// int nummer = int.Parse(Console.ReadLine());
+// int result = nummer *2;
+// Console.WriteLine("dubbla värdet är:"+ result);
+// Console.ReadLine();
+
+//övning 7
+
+ Console.WriteLine("skriv det numret som du tänkte? ");
+ bool succes = int.TryParse(Console.ReadLine(), out int nummer);
+
+ if (succes == true)
+ {
+   int result = nummer * 2;
+   Console.WriteLine("dubbla värdet är:" + result);
+ }
+
+ if (succes == false)
+ {
+   Console.WriteLine("det är inte en siffra ");
+ }
+ Console.ReadLine();
+
+
