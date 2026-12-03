@@ -67,19 +67,33 @@
 
 //övning 7
 
- Console.WriteLine("skriv det numret som du tänkte? ");
- bool succes = int.TryParse(Console.ReadLine(), out int nummer);
+//  Console.WriteLine("skriv det numret som du tänkte? ");
+//  bool succes = int.TryParse(Console.ReadLine(), out int nummer);
 
- if (succes == true)
- {
-   int result = nummer * 2;
-   Console.WriteLine("dubbla värdet är:" + result);
- }
+//  if (succes == true)
+//  {
+//    int result = nummer * 2;
+//    Console.WriteLine("dubbla värdet är:" + result);
+//  }
 
- if (succes == false)
- {
-   Console.WriteLine("det är inte en siffra ");
- }
- Console.ReadLine();
+//  if (succes == false)
+//  {
+//    Console.WriteLine("det är inte en siffra ");
+//  }
+//  Console.ReadLine();
+//övning 8
+
+// for(int i = 0; i<5; i++ )
+// {
+//   Console.WriteLine("skriv ett tal:");
+//   int tal = int.Parse(Console.ReadLine());
+//   if(tal>5)
+//   {
+//     Console.WriteLine("högre än 5");
+//   }
+//   }
+//   Console.ReadLine();
+  
+
 
 
